@@ -34,12 +34,17 @@ tell you whether a mark is any good.
   run in a terminal.
 - **No decision on how the editor is built.** Whether kawung becomes a fork of an existing editor
   or is written from scratch has not been decided.
-- **No settled name.** "kawung" is provisional until it is clear that no one else ships a design
-  application under it.
 - **No licence file.** Choosing one is open.
 
 Nothing in this repository should be read as a product announcement. It is the measurable part,
 committed so the measurements can be checked.
+
+## The name
+
+kawung is the name, and it was chosen with the collisions in hand rather than in ignorance of
+them. There is an Indonesian legal and business research product at kawung.id, and there is a
+batik puzzle game under the name too. Neither is a design tool. The name was checked, the
+collisions were known, and the decision was to keep it.
 
 ## Running the tools
 
