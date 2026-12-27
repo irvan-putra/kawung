@@ -28,12 +28,12 @@ a number to read beside the picture.
 that are worth keeping, and the limits, including the one that matters most — these tools cannot
 tell you whether a mark is any good.
 
-## What is not here, and is not decided
+## What is not here
 
-- **No editor.** There is no application, no interface and no file format of its own. The tools
-  run in a terminal.
-- **No decision on how the editor is built.** Whether kawung becomes a fork of an existing editor
-  or is written from scratch has not been decided.
+- **No editor yet.** There is no application, no interface and no file format of its own. The
+  tools run in a terminal.
+- **Built, not forked.** The editor is written for this project rather than forked from another
+  one. `ROADMAP.md` holds the first version and what is deliberately left out of it.
 - **No licence file.** Choosing one is open.
 
 Nothing in this repository should be read as a product announcement. It is the measurable part,
@@ -88,6 +88,7 @@ README: the tools said a great deal and could not choose.
 
 ## Layout
 
+- `ROADMAP.md` — the first version, its order, and what is deliberately not in it.
 - `SKILL.md` — the document for the tools: commands, drawing rules, limits.
 - `scripts/design.py` — the commands.
 - `scripts/svgkit.py` — rendering, silhouette masks, Hu moments, colour distance, contrast.
