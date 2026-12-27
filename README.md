@@ -1,7 +1,7 @@
 # kawung
 
 A design tool being built. What is in this repository today is the measuring half of it: tools
-that report facts about a mark or a layout, and the record of five real marks run through them.
+that report facts about a mark, and the record of five real marks run through them.
 
 There is no editor here. Nothing in this repository draws a picture for you or shows one on a
 screen.

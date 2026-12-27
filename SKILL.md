@@ -1,6 +1,6 @@
 ---
 name: design
-description: Measure a mark or a layout instead of guessing at it. Draw and edit SVG with named layers, render at 16, 32, 48 and 120 from the vector, and report what the numbers say: palette conformance, contrast, what is left of the drawing at each size, silhouette parts, and how close the silhouette is to a reference such as the Python logo. Use when drawing or judging a logo, icon, favicon or layout for a project. It measures; it does not judge taste.
+description: Measure a mark instead of guessing at it. Draw and edit SVG with named layers, render at 16, 32, 48 and 120 from the vector, and report what the numbers say: palette conformance, contrast, what is left of the drawing at each size, silhouette parts, and how close the silhouette is to a reference such as the Python logo. Use when drawing or judging a logo, icon or favicon for a project. It measures; it does not judge taste.
 ---
 
 # Design: what these tools can and cannot tell you
