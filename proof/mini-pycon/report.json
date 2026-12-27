@@ -1,0 +1,665 @@
+{
+  "01-mask-rising-body": {
+    "file": "proof/mini-pycon/marks/01-mask-rising-body.svg",
+    "verdict": "WARN",
+    "checks": [
+      {
+        "id": "palette",
+        "verdict": "PASS",
+        "value": "all colours in palette",
+        "message": "every colour is a project token"
+      },
+      {
+        "id": "layers",
+        "verdict": "PASS",
+        "value": "1 layer(s), 0 loose",
+        "message": "named layers: ['mark']"
+      },
+      {
+        "id": "stroke-weight",
+        "verdict": "PASS",
+        "value": 17.1,
+        "message": "thinnest stroke is 17.1 at 512 (floor 15)"
+      },
+      {
+        "id": "contrast",
+        "verdict": "PASS",
+        "value": {
+          "#00754a": {
+            "on_paper": 5.66,
+            "on_ink": 2.65
+          },
+          "#fffdf5": {
+            "on_paper": 1.0,
+            "on_ink": 15.01
+          },
+          "#ff6398": {
+            "on_paper": 2.75,
+            "on_ink": 5.45
+          },
+          "#062b20": {
+            "on_paper": 15.01,
+            "on_ink": 1.0
+          },
+          "#ffcd28": {
+            "on_paper": 1.47,
+            "on_ink": 10.2
+          }
+        },
+        "message": "every colour clears one surface"
+      },
+      {
+        "id": "one-shape",
+        "verdict": "PASS",
+        "value": "1 part(s) over 1%",
+        "message": "one continuous shape"
+      },
+      {
+        "id": "loop",
+        "verdict": "INFO",
+        "value": 0,
+        "message": "0 enclosed hole(s) in the silhouette"
+      },
+      {
+        "id": "size-16",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.417,
+          "clean": 0.583,
+          "dominant": 0.469,
+          "regions": 3,
+          "min_stroke_px": 0.53,
+          "edge_contrast": 49.6
+        },
+        "message": "thinnest stroke 0.53 px; 2 filled detail(s) under 1.5 px; 3 separated region(s), largest colour 47% of the mark; 58% of the mark lands on a palette colour, 42% is blend; edge contrast 50 of 255 | a 0.53 px stroke cannot be drawn at 16 px: it arrives as a faint haze; 2 filled detail(s) below 1.5 px: [('mark', 1.23), ('mark', 1.23)]"
+      },
+      {
+        "id": "size-32",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.337,
+          "clean": 0.663,
+          "dominant": 0.626,
+          "regions": 11,
+          "min_stroke_px": 1.07,
+          "edge_contrast": 49.4
+        },
+        "message": "thinnest stroke 1.07 px; 11 separated region(s), largest colour 63% of the mark; 66% of the mark lands on a palette colour, 34% is blend; edge contrast 49 of 255"
+      },
+      {
+        "id": "size-48",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.165,
+          "clean": 0.835,
+          "dominant": 0.579,
+          "regions": 11,
+          "min_stroke_px": 1.6,
+          "edge_contrast": 55.1
+        },
+        "message": "thinnest stroke 1.60 px; 11 separated region(s), largest colour 58% of the mark; 84% of the mark lands on a palette colour, 17% is blend; edge contrast 55 of 255"
+      },
+      {
+        "id": "size-120",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.064,
+          "clean": 0.936,
+          "dominant": 0.565,
+          "regions": 11,
+          "min_stroke_px": 4.0,
+          "edge_contrast": 55.4
+        },
+        "message": "thinnest stroke 4.00 px; 11 separated region(s), largest colour 56% of the mark; 94% of the mark lands on a palette colour, 6% is blend; edge contrast 55 of 255"
+      },
+      {
+        "id": "square-silhouette",
+        "verdict": "INFO",
+        "value": 0.508,
+        "message": "silhouette fills 51% of its bounding square - not square"
+      },
+      {
+        "id": "similarity",
+        "verdict": "PASS",
+        "value": [
+          {
+            "reference": "psf-python-two-snakes.svg",
+            "silhouette_iou": 0.367,
+            "at_rotation": 0,
+            "shape_hu_distance": 8.253,
+            "tone_distance": 0.74
+          }
+        ],
+        "message": "clear of every reference"
+      }
+    ]
+  },
+  "02-monas-crowned-by-mask": {
+    "file": "proof/mini-pycon/marks/02-monas-crowned-by-mask.svg",
+    "verdict": "WARN",
+    "checks": [
+      {
+        "id": "palette",
+        "verdict": "PASS",
+        "value": "all colours in palette",
+        "message": "every colour is a project token"
+      },
+      {
+        "id": "layers",
+        "verdict": "PASS",
+        "value": "1 layer(s), 0 loose",
+        "message": "named layers: ['mark']"
+      },
+      {
+        "id": "stroke-weight",
+        "verdict": "WARN",
+        "value": 14.5,
+        "message": "thinnest stroke is 14.5 at 512 (floor 15)"
+      },
+      {
+        "id": "contrast",
+        "verdict": "PASS",
+        "value": {
+          "#062b20": {
+            "on_paper": 15.01,
+            "on_ink": 1.0
+          },
+          "#00754a": {
+            "on_paper": 5.66,
+            "on_ink": 2.65
+          },
+          "#fffdf5": {
+            "on_paper": 1.0,
+            "on_ink": 15.01
+          },
+          "#ff6398": {
+            "on_paper": 2.75,
+            "on_ink": 5.45
+          },
+          "#ffcd28": {
+            "on_paper": 1.47,
+            "on_ink": 10.2
+          }
+        },
+        "message": "every colour clears one surface"
+      },
+      {
+        "id": "one-shape",
+        "verdict": "PASS",
+        "value": "1 part(s) over 1%",
+        "message": "one continuous shape"
+      },
+      {
+        "id": "loop",
+        "verdict": "INFO",
+        "value": 0,
+        "message": "0 enclosed hole(s) in the silhouette"
+      },
+      {
+        "id": "size-16",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.619,
+          "clean": 0.381,
+          "dominant": 0.375,
+          "regions": 6,
+          "min_stroke_px": 0.45,
+          "edge_contrast": 48.1
+        },
+        "message": "thinnest stroke 0.45 px; 3 filled detail(s) under 1.5 px; 6 separated region(s), largest colour 38% of the mark; 38% of the mark lands on a palette colour, 62% is blend; edge contrast 48 of 255 | a 0.45 px stroke cannot be drawn at 16 px: it arrives as a faint haze; 3 filled detail(s) below 1.5 px: [('mark', 0.64), ('mark', 1.01), ('mark', 1.01)]"
+      },
+      {
+        "id": "size-32",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.338,
+          "clean": 0.662,
+          "dominant": 0.365,
+          "regions": 11,
+          "min_stroke_px": 0.91,
+          "edge_contrast": 67.1
+        },
+        "message": "thinnest stroke 0.91 px; 1 filled detail(s) under 1.5 px; 11 separated region(s), largest colour 37% of the mark; 66% of the mark lands on a palette colour, 34% is blend; edge contrast 67 of 255 | a 0.91 px stroke cannot be drawn at 32 px: it arrives as a faint haze; 1 filled detail(s) below 1.5 px: [('mark', 1.28)]"
+      },
+      {
+        "id": "size-48",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.205,
+          "clean": 0.795,
+          "dominant": 0.327,
+          "regions": 10,
+          "min_stroke_px": 1.36,
+          "edge_contrast": 62.7
+        },
+        "message": "thinnest stroke 1.36 px; 10 separated region(s), largest colour 33% of the mark; 80% of the mark lands on a palette colour, 20% is blend; edge contrast 63 of 255"
+      },
+      {
+        "id": "size-120",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.067,
+          "clean": 0.933,
+          "dominant": 0.368,
+          "regions": 9,
+          "min_stroke_px": 3.4,
+          "edge_contrast": 58.0
+        },
+        "message": "thinnest stroke 3.40 px; 9 separated region(s), largest colour 37% of the mark; 93% of the mark lands on a palette colour, 7% is blend; edge contrast 58 of 255"
+      },
+      {
+        "id": "square-silhouette",
+        "verdict": "INFO",
+        "value": 0.481,
+        "message": "silhouette fills 48% of its bounding square - not square"
+      },
+      {
+        "id": "similarity",
+        "verdict": "PASS",
+        "value": [
+          {
+            "reference": "psf-python-two-snakes.svg",
+            "silhouette_iou": 0.393,
+            "at_rotation": 180,
+            "shape_hu_distance": 8.62,
+            "tone_distance": 1.047
+          }
+        ],
+        "message": "clear of every reference"
+      }
+    ]
+  },
+  "03-one-batik-tile": {
+    "file": "proof/mini-pycon/marks/03-one-batik-tile.svg",
+    "verdict": "WARN",
+    "checks": [
+      {
+        "id": "palette",
+        "verdict": "PASS",
+        "value": "all colours in palette",
+        "message": "every colour is a project token"
+      },
+      {
+        "id": "layers",
+        "verdict": "PASS",
+        "value": "1 layer(s), 0 loose",
+        "message": "named layers: ['mark']"
+      },
+      {
+        "id": "stroke-weight",
+        "verdict": "WARN",
+        "value": 13.7,
+        "message": "thinnest stroke is 13.7 at 512 (floor 15)"
+      },
+      {
+        "id": "contrast",
+        "verdict": "PASS",
+        "value": {
+          "#00754a": {
+            "on_paper": 5.66,
+            "on_ink": 2.65
+          },
+          "#fffdf5": {
+            "on_paper": 1.0,
+            "on_ink": 15.01
+          },
+          "#ff6398": {
+            "on_paper": 2.75,
+            "on_ink": 5.45
+          },
+          "#ffcd28": {
+            "on_paper": 1.47,
+            "on_ink": 10.2
+          },
+          "#062b20": {
+            "on_paper": 15.01,
+            "on_ink": 1.0
+          }
+        },
+        "message": "every colour clears one surface"
+      },
+      {
+        "id": "one-shape",
+        "verdict": "PASS",
+        "value": "1 part(s) over 1%",
+        "message": "one continuous shape"
+      },
+      {
+        "id": "loop",
+        "verdict": "INFO",
+        "value": 4,
+        "message": "4 enclosed hole(s) in the silhouette"
+      },
+      {
+        "id": "size-16",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.294,
+          "clean": 0.706,
+          "dominant": 0.883,
+          "regions": 3,
+          "min_stroke_px": 0.43,
+          "edge_contrast": 54.7
+        },
+        "message": "thinnest stroke 0.43 px; 3 filled detail(s) under 1.5 px; 3 separated region(s), largest colour 88% of the mark; 71% of the mark lands on a palette colour, 29% is blend; edge contrast 55 of 255 | a 0.43 px stroke cannot be drawn at 16 px: it arrives as a faint haze; 3 filled detail(s) below 1.5 px: [('mark', 0.64), ('mark', 0.96), ('mark', 0.96)]"
+      },
+      {
+        "id": "size-32",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.241,
+          "clean": 0.759,
+          "dominant": 0.749,
+          "regions": 4,
+          "min_stroke_px": 0.85,
+          "edge_contrast": 53.1
+        },
+        "message": "thinnest stroke 0.85 px; 1 filled detail(s) under 1.5 px; 4 separated region(s), largest colour 75% of the mark; 76% of the mark lands on a palette colour, 24% is blend; edge contrast 53 of 255 | a 0.85 px stroke cannot be drawn at 32 px: it arrives as a faint haze; 1 filled detail(s) below 1.5 px: [('mark', 1.28)]"
+      },
+      {
+        "id": "size-48",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.178,
+          "clean": 0.822,
+          "dominant": 0.772,
+          "regions": 6,
+          "min_stroke_px": 1.28,
+          "edge_contrast": 62.8
+        },
+        "message": "thinnest stroke 1.28 px; 6 separated region(s), largest colour 77% of the mark; 82% of the mark lands on a palette colour, 18% is blend; edge contrast 63 of 255"
+      },
+      {
+        "id": "size-120",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.078,
+          "clean": 0.922,
+          "dominant": 0.765,
+          "regions": 8,
+          "min_stroke_px": 3.2,
+          "edge_contrast": 66.0
+        },
+        "message": "thinnest stroke 3.20 px; 8 separated region(s), largest colour 76% of the mark; 92% of the mark lands on a palette colour, 8% is blend; edge contrast 66 of 255"
+      },
+      {
+        "id": "square-silhouette",
+        "verdict": "INFO",
+        "value": 0.519,
+        "message": "silhouette fills 52% of its bounding square - not square"
+      },
+      {
+        "id": "similarity",
+        "verdict": "WARN",
+        "value": [
+          {
+            "reference": "psf-python-two-snakes.svg",
+            "silhouette_iou": 0.692,
+            "at_rotation": 0,
+            "shape_hu_distance": 11.246,
+            "tone_distance": 0.566
+          }
+        ],
+        "message": "silhouette 0.69 of psf-python-two-snakes.svg is close to the 0.85 copy line, though the shape differs (Hu 11.246)"
+      }
+    ]
+  },
+  "04-lockup-line": {
+    "file": "proof/mini-pycon/marks/04-lockup-line.svg",
+    "verdict": "WARN",
+    "checks": [
+      {
+        "id": "palette",
+        "verdict": "PASS",
+        "value": "all colours in palette",
+        "message": "every colour is a project token"
+      },
+      {
+        "id": "layers",
+        "verdict": "PASS",
+        "value": "1 layer(s), 0 loose",
+        "message": "named layers: ['mark']"
+      },
+      {
+        "id": "stroke-weight",
+        "verdict": "PASS",
+        "value": 15.4,
+        "message": "thinnest stroke is 15.4 at 512 (floor 15)"
+      },
+      {
+        "id": "contrast",
+        "verdict": "PASS",
+        "value": {
+          "#00754a": {
+            "on_paper": 5.66,
+            "on_ink": 2.65
+          },
+          "#062b20": {
+            "on_paper": 15.01,
+            "on_ink": 1.0
+          },
+          "#ffcd28": {
+            "on_paper": 1.47,
+            "on_ink": 10.2
+          },
+          "#ff6398": {
+            "on_paper": 2.75,
+            "on_ink": 5.45
+          }
+        },
+        "message": "every colour clears one surface"
+      },
+      {
+        "id": "one-shape",
+        "verdict": "WARN",
+        "value": "3 part(s) over 1%",
+        "message": "3 separate parts: [13593, 557, 459]"
+      },
+      {
+        "id": "loop",
+        "verdict": "INFO",
+        "value": 0,
+        "message": "0 enclosed hole(s) in the silhouette"
+      },
+      {
+        "id": "size-16",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.451,
+          "clean": 0.549,
+          "dominant": 0.36,
+          "regions": 4,
+          "min_stroke_px": 0.48,
+          "edge_contrast": 58.6
+        },
+        "message": "thinnest stroke 0.48 px; 2 filled detail(s) under 1.5 px; 4 separated region(s), largest colour 36% of the mark; 55% of the mark lands on a palette colour, 45% is blend; edge contrast 59 of 255 | a 0.48 px stroke cannot be drawn at 16 px: it arrives as a faint haze; 2 filled detail(s) below 1.5 px: [('mark', 1.12), ('mark', 1.12)]"
+      },
+      {
+        "id": "size-32",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.192,
+          "clean": 0.808,
+          "dominant": 0.31,
+          "regions": 11,
+          "min_stroke_px": 0.96,
+          "edge_contrast": 60.0
+        },
+        "message": "thinnest stroke 0.96 px; 11 separated region(s), largest colour 31% of the mark; 81% of the mark lands on a palette colour, 19% is blend; edge contrast 60 of 255 | a 0.96 px stroke cannot be drawn at 32 px: it arrives as a faint haze"
+      },
+      {
+        "id": "size-48",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.16,
+          "clean": 0.84,
+          "dominant": 0.347,
+          "regions": 12,
+          "min_stroke_px": 1.44,
+          "edge_contrast": 54.0
+        },
+        "message": "thinnest stroke 1.44 px; 12 separated region(s), largest colour 35% of the mark; 84% of the mark lands on a palette colour, 16% is blend; edge contrast 54 of 255"
+      },
+      {
+        "id": "size-120",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.052,
+          "clean": 0.948,
+          "dominant": 0.348,
+          "regions": 10,
+          "min_stroke_px": 3.6,
+          "edge_contrast": 52.8
+        },
+        "message": "thinnest stroke 3.60 px; 10 separated region(s), largest colour 35% of the mark; 95% of the mark lands on a palette colour, 5% is blend; edge contrast 53 of 255"
+      },
+      {
+        "id": "square-silhouette",
+        "verdict": "INFO",
+        "value": 0.474,
+        "message": "silhouette fills 47% of its bounding square - not square"
+      },
+      {
+        "id": "similarity",
+        "verdict": "PASS",
+        "value": [
+          {
+            "reference": "psf-python-two-snakes.svg",
+            "silhouette_iou": 0.437,
+            "at_rotation": 90,
+            "shape_hu_distance": 7.078,
+            "tone_distance": 0.993
+          }
+        ],
+        "message": "clear of every reference"
+      }
+    ]
+  },
+  "05-solid-silhouette": {
+    "file": "proof/mini-pycon/marks/05-solid-silhouette.svg",
+    "verdict": "WARN",
+    "checks": [
+      {
+        "id": "palette",
+        "verdict": "PASS",
+        "value": "all colours in palette",
+        "message": "every colour is a project token"
+      },
+      {
+        "id": "layers",
+        "verdict": "PASS",
+        "value": "1 layer(s), 0 loose",
+        "message": "named layers: ['mark']"
+      },
+      {
+        "id": "stroke-weight",
+        "verdict": "PASS",
+        "value": 17.1,
+        "message": "thinnest stroke is 17.1 at 512 (floor 15)"
+      },
+      {
+        "id": "contrast",
+        "verdict": "PASS",
+        "value": {
+          "#062b20": {
+            "on_paper": 15.01,
+            "on_ink": 1.0
+          },
+          "#fffdf5": {
+            "on_paper": 1.0,
+            "on_ink": 15.01
+          },
+          "#ffcd28": {
+            "on_paper": 1.47,
+            "on_ink": 10.2
+          }
+        },
+        "message": "every colour clears one surface"
+      },
+      {
+        "id": "one-shape",
+        "verdict": "PASS",
+        "value": "1 part(s) over 1%",
+        "message": "one continuous shape"
+      },
+      {
+        "id": "loop",
+        "verdict": "INFO",
+        "value": 0,
+        "message": "0 enclosed hole(s) in the silhouette"
+      },
+      {
+        "id": "size-16",
+        "verdict": "WARN",
+        "value": {
+          "haze": 0.529,
+          "clean": 0.471,
+          "dominant": 0.75,
+          "regions": 3,
+          "min_stroke_px": 0.53,
+          "edge_contrast": 79.0
+        },
+        "message": "thinnest stroke 0.53 px; 2 filled detail(s) under 1.5 px; 3 separated region(s), largest colour 75% of the mark; 47% of the mark lands on a palette colour, 53% is blend; edge contrast 79 of 255 | a 0.53 px stroke cannot be drawn at 16 px: it arrives as a faint haze; 2 filled detail(s) below 1.5 px: [('mark', 1.33), ('mark', 1.33)]"
+      },
+      {
+        "id": "size-32",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.288,
+          "clean": 0.712,
+          "dominant": 0.865,
+          "regions": 2,
+          "min_stroke_px": 1.07,
+          "edge_contrast": 95.8
+        },
+        "message": "thinnest stroke 1.07 px; 2 separated region(s), largest colour 87% of the mark; 71% of the mark lands on a palette colour, 29% is blend; edge contrast 96 of 255"
+      },
+      {
+        "id": "size-48",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.159,
+          "clean": 0.841,
+          "dominant": 0.932,
+          "regions": 2,
+          "min_stroke_px": 1.6,
+          "edge_contrast": 78.7
+        },
+        "message": "thinnest stroke 1.60 px; 2 separated region(s), largest colour 93% of the mark; 84% of the mark lands on a palette colour, 16% is blend; edge contrast 79 of 255"
+      },
+      {
+        "id": "size-120",
+        "verdict": "MEASURED",
+        "value": {
+          "haze": 0.067,
+          "clean": 0.933,
+          "dominant": 0.948,
+          "regions": 2,
+          "min_stroke_px": 4.0,
+          "edge_contrast": 81.4
+        },
+        "message": "thinnest stroke 4.00 px; 2 separated region(s), largest colour 95% of the mark; 93% of the mark lands on a palette colour, 7% is blend; edge contrast 81 of 255"
+      },
+      {
+        "id": "square-silhouette",
+        "verdict": "INFO",
+        "value": 0.538,
+        "message": "silhouette fills 54% of its bounding square - not square"
+      },
+      {
+        "id": "similarity",
+        "verdict": "PASS",
+        "value": [
+          {
+            "reference": "psf-python-two-snakes.svg",
+            "silhouette_iou": 0.353,
+            "at_rotation": 90,
+            "shape_hu_distance": 11.503,
+            "tone_distance": 0.711
+          }
+        ],
+        "message": "clear of every reference"
+      }
+    ]
+  }
+}

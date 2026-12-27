@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img">
+  <g id="mark">
+<path d="M55 118V82h10v36z" fill="#062b20" />
+<path
+d="M60 40 44 14M60 40 76 14M60 40V14"
+fill="none"
+stroke="#062b20"
+stroke-width="10"
+stroke-linecap="round"
+/>
+<circle cx="60" cy="62" r="26" fill="#062b20" />
+<circle cx="51" cy="58" r="5" fill="#fffdf5" />
+<circle cx="69" cy="58" r="5" fill="#fffdf5" />
+<path
+d="M51 72q9 5 18 0"
+fill="none"
+stroke="#fffdf5"
+stroke-width="4"
+stroke-linecap="round"
+/>
+<g transform="translate(60 2)">
+<path
+d="M0 0c5 5 6.6 7.8 6.6 10a6.6 6.6 0 0 1-13.2 0c0-2.2 1.6-5 6.6-10z"
+fill="#ffcd28"
+/>
+</g>
+  </g>
+</svg>

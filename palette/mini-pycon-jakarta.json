@@ -1,0 +1,16 @@
+{
+  "name": "Mini PyCon Jakarta",
+  "source": "https://vanipy.com/kaji/mini-pycon-logo/ - the colours and face the site already uses, so a mark costs no second redesign",
+  "colours": {
+    "ink": "#062b20",
+    "green": "#00754a",
+    "gold": "#ffcd28",
+    "pink": "#ff6398"
+  },
+  "surfaces": {
+    "paper": "#fffdf5",
+    "ink": "#062b20"
+  },
+  "typeface": "Plus Jakarta Sans",
+  "notes": "gold #ffcd28 sits close to the PSF device yellow by design; colour alone never decides the similarity check"
+}

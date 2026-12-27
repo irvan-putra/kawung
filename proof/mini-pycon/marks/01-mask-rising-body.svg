@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img">
+  <g id="mark">
+<path
+d="M60 118V60"
+fill="none"
+stroke="#00754a"
+stroke-width="20"
+stroke-linecap="round"
+/>
+<path d="M60 88 70 98 60 108 50 98z" fill="#fffdf5" />
+<path
+d="M44 30 32 10M52 26 45 2M76 30 88 10M68 26 75 2"
+fill="none"
+stroke="#ff6398"
+stroke-width="6"
+stroke-linecap="round"
+/>
+<path d="M53 30 55 12h10l2 18z" fill="#062b20" />
+<g transform="translate(60 2)">
+<path
+d="M0 0c5 5 6.6 7.8 6.6 10a6.6 6.6 0 0 1-13.2 0c0-2.2 1.6-5 6.6-10z"
+fill="#ffcd28"
+/>
+</g>
+<circle cx="60" cy="46" r="26" fill="#ffcd28" />
+<circle cx="51" cy="43" r="4.6" fill="#062b20" />
+<circle cx="69" cy="43" r="4.6" fill="#062b20" />
+<path
+d="M50 58q10 6 20 0"
+fill="none"
+stroke="#062b20"
+stroke-width="4"
+stroke-linecap="round"
+/>
+  </g>
+</svg>
